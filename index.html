@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Inventario | App Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Panel de Control de Pedidos</h1>
+            <p>Registro rápido de productos y existencias</p>
+        </header>
+
+        <section class="form-section">
+            <input type="text" id="producto" placeholder="Nombre del producto (ej. Superarroz)">
+            <input type="number" id="cantidad" placeholder="Cantidad">
+            <button onclick="agregarPedido()">Registrar Pedido</button>
+        </section>
+
+        <section class="list-section">
+            <h2>Pedidos Recientes</h2>
+            <ul id="lista-pedidos">
+                </ul>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
